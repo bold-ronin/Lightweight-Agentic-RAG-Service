@@ -108,7 +108,7 @@ JSON SCHEMA:
     user_prompt = f"Context:\n{context}\n\nUser Query:\n{user_query}"
 
     response = await client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model="openai/gpt-oss-20b",
         # Try 70b-versatile for smarter reasoning, or keep 8b-instant for speed
         # model="llama-3.3-70b-versatile",
         messages=[
