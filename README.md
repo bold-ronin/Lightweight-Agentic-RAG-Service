@@ -132,7 +132,7 @@ Visit: https://agentic-lead-rag.onrender.com/docs
 
 The GUI on Streamlit also deployed on render you can access it
 
-Here: https://agentic-lead-rag-gui.onrender.com/
+Here: https://agentic-lead-rag.streamlit.app/
 
 ## 🎬🎥📷 Demo/Screenshot
 
